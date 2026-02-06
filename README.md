@@ -1,0 +1,27 @@
+# 🌾 Crop Yield Prediction & Smart Irrigation System
+
+A machine learning–based decision support system designed to help farmers make data-driven decisions for improving crop yield and optimizing irrigation water usage.
+
+## 📌 Overview
+This project predicts crop yield using historical agricultural data, soil parameters, and environmental conditions. It also provides smart irrigation recommendations to prevent water wastage and promote sustainable farming practices.
+
+The system uses *crop-specific Random Forest models* to ensure realistic and accurate predictions and is deployed as an *interactive web application using Streamlit*.
+
+## ✨ Key Features
+- Crop yield prediction (tons/hectare)
+- Smart irrigation water recommendation (mm/week)
+- Future yield prediction based on expected conditions
+- Interactive and easy-to-use web interface
+
+## 🛠️ Technology Stack
+- Python
+- Scikit-learn
+- Pandas, NumPy
+- Streamlit
+- Matplotlib
+
+## 🚀 How to Run
+```bash
+pip install -r requirements.txt
+streamlit run main.py﻿
+
